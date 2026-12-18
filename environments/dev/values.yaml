@@ -1,7 +1,7 @@
 app:
   image:
-    tag: task3
-  readinessPath: /health
+    tag: task5
+  readinessPath: /ready
 
 storage:
   nodeName: task-3-m02
